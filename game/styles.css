@@ -1,0 +1,30 @@
+:root {
+  color-scheme: dark;
+  font-family: ui-rounded, "Trebuchet MS", system-ui, sans-serif;
+  background: #102b2d;
+  color: #f8edd3;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; }
+body {
+  display: grid;
+  place-items: center;
+  background: radial-gradient(ellipse at 52% 45%, #24494a 0, #102b2d 72%);
+}
+#game-shell {
+  width: min(100vw, 177.78vh);
+  height: min(100vh, 56.25vw);
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #65837b55;
+  border-radius: 14px;
+  box-shadow: 0 20px 80px #07181999;
+}
+canvas { display: block; width: 100%; height: 100%; touch-action: none; outline: 0; }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+@media (max-aspect-ratio: 4/3) {
+  #game-shell { width: 100vw; height: 56.25vw; max-height: 100vh; border-radius: 0; }
+}
